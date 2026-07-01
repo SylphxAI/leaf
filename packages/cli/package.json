@@ -1,6 +1,6 @@
 {
 	"name": "@sylphx/leaf-cli",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"type": "module",
 	"description": "🚀 Command-line interface for Leaf documentation framework",
 	"bin": {
